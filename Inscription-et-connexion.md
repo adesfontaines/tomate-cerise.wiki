@@ -4,7 +4,9 @@
 
 Les producteurs peuvent proposer leurs paniers depuis leur espace partenaire. Les clients créent un compte avec leurs coordonnées et choisissent un point de retrait disponible.
 
-Les adresses email sont insensibles à la casse. `Jean.Dupont@exemple.fr` et `jean.dupont@exemple.fr` désignent le même compte. La normalisation est effectuée côté serveur.
+Pour les adresses `@softfluent.com`, les points du nom local sont ignorés et tout ce qui suit le premier `+` est considéré comme une étiquette. Ainsi, `a.de+mobile@softfluent.com` désigne le même compte que `ade@softfluent.com`. Cette normalisation est effectuée côté serveur avant validation et recherche en base.
+
+Les règles d'alias sont spécifiques aux adresses `@softfluent.com` et ne s'appliquent pas au nom de domaine.
 
 ## Mot de passe oublié
 
